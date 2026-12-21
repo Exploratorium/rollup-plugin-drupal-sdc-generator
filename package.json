@@ -72,7 +72,7 @@
     "eslint-plugin-unused-imports": "^4.4.1",
     "globals": "^17.8.0",
     "jest": "^30.4.2",
-    "lefthook": "^2.1.10",
+    "lefthook": "^2.3.3",
     "prettier": "^3.9.5",
     "rollup": "^4.62.3",
     "rollup-plugin-copy": "^3.5.0"
